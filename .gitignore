@@ -1,0 +1,14 @@
+.env
+.env.*
+!.env.example
+.DS_Store
+
+backend/.env
+backend/.env.*
+frontend/.env
+frontend/.env.*
+
+backend/__pycache__/
+backend/venv/
+frontend/node_modules/
+frontend/dist/
